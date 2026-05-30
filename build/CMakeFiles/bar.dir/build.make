@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/wxy/demo
+CMAKE_SOURCE_DIR = /home/ziheng/demo
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/wxy/demo/build
+CMAKE_BINARY_DIR = /home/ziheng/demo/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/bar.dir/depend.make
@@ -72,44 +72,44 @@ include CMakeFiles/bar.dir/flags.make
 CMakeFiles/bar.dir/bar.cpp.o: CMakeFiles/bar.dir/flags.make
 CMakeFiles/bar.dir/bar.cpp.o: ../bar.cpp
 CMakeFiles/bar.dir/bar.cpp.o: CMakeFiles/bar.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/wxy/demo/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/bar.dir/bar.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/bar.dir/bar.cpp.o -MF CMakeFiles/bar.dir/bar.cpp.o.d -o CMakeFiles/bar.dir/bar.cpp.o -c /home/wxy/demo/bar.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ziheng/demo/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/bar.dir/bar.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/bar.dir/bar.cpp.o -MF CMakeFiles/bar.dir/bar.cpp.o.d -o CMakeFiles/bar.dir/bar.cpp.o -c /home/ziheng/demo/bar.cpp
 
 CMakeFiles/bar.dir/bar.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/bar.dir/bar.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/wxy/demo/bar.cpp > CMakeFiles/bar.dir/bar.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ziheng/demo/bar.cpp > CMakeFiles/bar.dir/bar.cpp.i
 
 CMakeFiles/bar.dir/bar.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/bar.dir/bar.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/wxy/demo/bar.cpp -o CMakeFiles/bar.dir/bar.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ziheng/demo/bar.cpp -o CMakeFiles/bar.dir/bar.cpp.s
 
 CMakeFiles/bar.dir/io_utils.cpp.o: CMakeFiles/bar.dir/flags.make
 CMakeFiles/bar.dir/io_utils.cpp.o: ../io_utils.cpp
 CMakeFiles/bar.dir/io_utils.cpp.o: CMakeFiles/bar.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/wxy/demo/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/bar.dir/io_utils.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/bar.dir/io_utils.cpp.o -MF CMakeFiles/bar.dir/io_utils.cpp.o.d -o CMakeFiles/bar.dir/io_utils.cpp.o -c /home/wxy/demo/io_utils.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ziheng/demo/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/bar.dir/io_utils.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/bar.dir/io_utils.cpp.o -MF CMakeFiles/bar.dir/io_utils.cpp.o.d -o CMakeFiles/bar.dir/io_utils.cpp.o -c /home/ziheng/demo/io_utils.cpp
 
 CMakeFiles/bar.dir/io_utils.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/bar.dir/io_utils.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/wxy/demo/io_utils.cpp > CMakeFiles/bar.dir/io_utils.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ziheng/demo/io_utils.cpp > CMakeFiles/bar.dir/io_utils.cpp.i
 
 CMakeFiles/bar.dir/io_utils.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/bar.dir/io_utils.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/wxy/demo/io_utils.cpp -o CMakeFiles/bar.dir/io_utils.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ziheng/demo/io_utils.cpp -o CMakeFiles/bar.dir/io_utils.cpp.s
 
 CMakeFiles/bar.dir/lightbar_detector.cpp.o: CMakeFiles/bar.dir/flags.make
 CMakeFiles/bar.dir/lightbar_detector.cpp.o: ../lightbar_detector.cpp
 CMakeFiles/bar.dir/lightbar_detector.cpp.o: CMakeFiles/bar.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/wxy/demo/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/bar.dir/lightbar_detector.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/bar.dir/lightbar_detector.cpp.o -MF CMakeFiles/bar.dir/lightbar_detector.cpp.o.d -o CMakeFiles/bar.dir/lightbar_detector.cpp.o -c /home/wxy/demo/lightbar_detector.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ziheng/demo/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/bar.dir/lightbar_detector.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/bar.dir/lightbar_detector.cpp.o -MF CMakeFiles/bar.dir/lightbar_detector.cpp.o.d -o CMakeFiles/bar.dir/lightbar_detector.cpp.o -c /home/ziheng/demo/lightbar_detector.cpp
 
 CMakeFiles/bar.dir/lightbar_detector.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/bar.dir/lightbar_detector.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/wxy/demo/lightbar_detector.cpp > CMakeFiles/bar.dir/lightbar_detector.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ziheng/demo/lightbar_detector.cpp > CMakeFiles/bar.dir/lightbar_detector.cpp.i
 
 CMakeFiles/bar.dir/lightbar_detector.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/bar.dir/lightbar_detector.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/wxy/demo/lightbar_detector.cpp -o CMakeFiles/bar.dir/lightbar_detector.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ziheng/demo/lightbar_detector.cpp -o CMakeFiles/bar.dir/lightbar_detector.cpp.s
 
 # Object files for target bar
 bar_OBJECTS = \
@@ -179,7 +179,7 @@ bar: /usr/lib/x86_64-linux-gnu/libopencv_photo.so.4.5.4d
 bar: /usr/lib/x86_64-linux-gnu/libopencv_imgproc.so.4.5.4d
 bar: /usr/lib/x86_64-linux-gnu/libopencv_core.so.4.5.4d
 bar: CMakeFiles/bar.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/wxy/demo/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable bar"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/ziheng/demo/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable bar"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/bar.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -191,6 +191,6 @@ CMakeFiles/bar.dir/clean:
 .PHONY : CMakeFiles/bar.dir/clean
 
 CMakeFiles/bar.dir/depend:
-	cd /home/wxy/demo/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/wxy/demo /home/wxy/demo /home/wxy/demo/build /home/wxy/demo/build /home/wxy/demo/build/CMakeFiles/bar.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/ziheng/demo/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ziheng/demo /home/ziheng/demo /home/ziheng/demo/build /home/ziheng/demo/build /home/ziheng/demo/build/CMakeFiles/bar.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/bar.dir/depend
 

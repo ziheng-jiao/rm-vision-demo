@@ -1,5 +1,5 @@
-CMakeFiles/bar.dir/bar.cpp.o: /home/wxy/demo/bar.cpp \
- /usr/include/stdc-predef.h /home/wxy/demo/io_utils.hpp \
+CMakeFiles/bar.dir/bar.cpp.o: /home/ziheng/demo/bar.cpp \
+ /usr/include/stdc-predef.h /home/ziheng/demo/io_utils.hpp \
  /usr/include/opencv4/opencv2/core.hpp \
  /usr/include/opencv4/opencv2/core/cvdef.h \
  /usr/include/opencv4/opencv2/core/version.hpp /usr/include/c++/11/limits \
@@ -262,4 +262,4 @@ CMakeFiles/bar.dir/bar.cpp.o: /home/wxy/demo/bar.cpp \
  /usr/include/c++/11/bits/locale_conv.h /usr/include/c++/11/iomanip \
  /usr/include/c++/11/bits/quoted_string.h /usr/include/c++/11/codecvt \
  /usr/include/c++/11/bits/fs_dir.h /usr/include/c++/11/bits/fs_ops.h \
- /home/wxy/demo/lightbar_detector.hpp /usr/include/c++/11/iostream
+ /home/ziheng/demo/lightbar_detector.hpp /usr/include/c++/11/iostream

@@ -8,9 +8,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/wxy/demo/bar.cpp" "CMakeFiles/bar.dir/bar.cpp.o" "gcc" "CMakeFiles/bar.dir/bar.cpp.o.d"
-  "/home/wxy/demo/io_utils.cpp" "CMakeFiles/bar.dir/io_utils.cpp.o" "gcc" "CMakeFiles/bar.dir/io_utils.cpp.o.d"
-  "/home/wxy/demo/lightbar_detector.cpp" "CMakeFiles/bar.dir/lightbar_detector.cpp.o" "gcc" "CMakeFiles/bar.dir/lightbar_detector.cpp.o.d"
+  "/home/ziheng/demo/bar.cpp" "CMakeFiles/bar.dir/bar.cpp.o" "gcc" "CMakeFiles/bar.dir/bar.cpp.o.d"
+  "/home/ziheng/demo/io_utils.cpp" "CMakeFiles/bar.dir/io_utils.cpp.o" "gcc" "CMakeFiles/bar.dir/io_utils.cpp.o.d"
+  "/home/ziheng/demo/lightbar_detector.cpp" "CMakeFiles/bar.dir/lightbar_detector.cpp.o" "gcc" "CMakeFiles/bar.dir/lightbar_detector.cpp.o.d"
   )
 
 # Targets to which this target links.

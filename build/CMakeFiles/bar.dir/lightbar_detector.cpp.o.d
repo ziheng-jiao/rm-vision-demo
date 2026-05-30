@@ -1,6 +1,6 @@
 CMakeFiles/bar.dir/lightbar_detector.cpp.o: \
- /home/wxy/demo/lightbar_detector.cpp /usr/include/stdc-predef.h \
- /home/wxy/demo/lightbar_detector.hpp \
+ /home/ziheng/demo/lightbar_detector.cpp /usr/include/stdc-predef.h \
+ /home/ziheng/demo/lightbar_detector.hpp \
  /usr/include/opencv4/opencv2/core.hpp \
  /usr/include/opencv4/opencv2/core/cvdef.h \
  /usr/include/opencv4/opencv2/core/version.hpp /usr/include/c++/11/limits \
