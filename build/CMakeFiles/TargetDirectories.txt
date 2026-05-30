@@ -1,3 +1,0 @@
-/home/ziheng/demo/build/CMakeFiles/bar.dir
-/home/ziheng/demo/build/CMakeFiles/edit_cache.dir
-/home/ziheng/demo/build/CMakeFiles/rebuild_cache.dir
